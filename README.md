@@ -898,6 +898,7 @@ OpenAI Connectors are first-party data integrations that let ChatGPT access serv
 - [Unni](https://chatgpt.com/apps/unni/asdk_app_6a222b08034c8191971de848048156c5) - Research cosmetic procedures and clinics. *Use case: Explore cosmetic and medical procedures and compare clinics before booking.*
 - [WeightWatchers](https://www.ww.com) - WW weight loss program and recipes. *Use case: Find GLP-1-friendly recipes and Points-tracked meals.*
 - [WeightWise](https://chatgpt.com/apps/weightwise) - Body composition calculator. *Use case: Compute BMI, body fat, and other body composition metrics.*
+- [Workouter](https://chatgpt.com/apps/workouter) - Build structured workouts and training plans and send them to Apple Watch. *Use case: Turn "6 x 800m with 90-second jog recoveries" or a 4-week 10K plan into workouts on your Apple Watch.*
 - [Zumba](https://www.zumba.com) - Find Zumba classes. *Use case: Local Zumba class lookup.*
 
 ## HR and Payroll
