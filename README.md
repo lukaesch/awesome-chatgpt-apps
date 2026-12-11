@@ -719,6 +719,7 @@ OpenAI Connectors are first-party data integrations that let ChatGPT access serv
 - [Kraken](https://www.kraken.com) - Find news about crypto assets. *Use case: Crypto news and asset information.*
 - [Kredit](https://chatgpt.com/apps/kredit) - UAE credit card finder. *Use case: Comparing and finding UAE credit cards by reward and benefit profile.*
 - [Kubera](https://www.kubera.com) - Net-worth tracker for self-managed wealth. *Use case: Aggregating bank, brokerage, crypto, real-estate, and alt assets into one balance sheet with allocation insights and benchmarks.*
+- [Kuotia](https://kuotia.com/servidor-mcp/) - Online gestoría for the self-employed in Spain. *Use case: Check Spanish tax deadlines and estimate the cuota de autónomos and IRPF; Kuotia clients can also see their tax status and write to their gestor.*
 - [Ledgy](https://chatgpt.com/apps/ledgy/asdk_app_6a037e4f480081919938b01d5943dec4) - Track expenses and plan budgets. *Use case: Log spending and set up budgets to monitor your personal finances.*
 - [Links Connect](https://chatgpt.com/apps/links-connect/asdk_app_6a0147bfff8c819184c7505d9b8af6aa) - Finance data connector. *Use case: Connect financial data sources to pull figures into ChatGPT.*
 - [LONA Trading Assistant](https://lona.agency) - Optimize trading strategies. *Use case: Trading strategy backtesting and optimization.*
