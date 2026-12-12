@@ -379,6 +379,7 @@ OpenAI Connectors are first-party data integrations that let ChatGPT access serv
 - [Demodesk](https://demodesk.com) - Sales meeting platform with coaching analytics in ChatGPT. *Use case: Pull sales meeting recordings, coaching insights, and conversation analytics into chat.*
 - [Dex](https://getdex.com) - Manage your Dex CRM. *Use case: Personal relationship CRM with contact reminders.*
 - [Every AI](https://chatgpt.com/apps/every-ai) - Client and invoice management. *Use case: Tracking clients, invoices, and payments for freelancers and small agencies.*
+- [FairValid](https://fairvalid.com) - Verify supplied email addresses, inspect verification results, and find work contacts with FairMatch. *Use case: Check an authorized prospect list before moving it into a separate CRM or sending workflow; an account and shared credit limits apply.*
 - [Grain](https://chatgpt.com/apps/grain/asdk_app_6a025f63da4081918e377c25a7481614) - AI meeting notes and conversation data. *Use case: Pull insights and action items from your recorded sales and team meetings.*
 - [Happenstance](https://www.happenstance.ai) - AI-powered network search across LinkedIn, Twitter, and contacts. *Use case: Sales prospecting through warm-intro paths, hiring searches, fundraising connections via your team's combined network.*
 - [HG Insights - RGI](https://chatgpt.com/apps/hg-insights-rgi/asdk_app_694638aebbec8191a888262fa0ea8561) - Sales prospect intelligence. *Use case: Research accounts and prospects' tech spend to target sales outreach.*
