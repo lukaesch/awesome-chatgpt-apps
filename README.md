@@ -977,6 +977,7 @@ OpenAI Connectors are first-party data integrations that let ChatGPT access serv
 - [Kickresume](https://www.kickresume.com) - AI-assisted resume and cover letter builder. *Use case: Generating ATS-friendly resumes from 40+ templates with GPT-4.1-powered text drafting.*
 - [LinkedIn](https://www.linkedin.com) - Professional network search and discovery. *Use case: Find candidates, recruiters, or contacts by role and company.*
 - [Nejo](https://chatgpt.com/apps/nejo) - German job search assistant. *Use case: Search Stellenangebote and tailor applications for the German market.*
+- [OpeningsFirst](https://openingsfirst.com/ai) - New jobs from 150,000+ company career pages in the US and India. *Use case: Find jobs the day employers post them, tailor a résumé, and track applications.*
 - [Resume Builder](https://chatgpt.com/apps/resume-builder) - Resume analysis and refinement. *Use case: Tailor and polish your resume against a target job description.*
 - [Resume.io](https://www.resume.io) - Online resume builder. *Use case: Build, edit, and download a recruiter-ready resume in PDF or Word.*
 - [ResumeBoost](https://chatgpt.com/apps/resumeboost/asdk_app_69cfdceca0d48191afc196036dbfca5a) - Optimize resume and cover letter. *Use case: Tailor your resume and cover letter to a specific job posting.*
