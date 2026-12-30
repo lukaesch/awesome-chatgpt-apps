@@ -85,6 +85,7 @@ This list is maintained weekly. To contribute, see [CONTRIBUTING.md](CONTRIBUTIN
 - [Fal](https://chatgpt.com/apps/fal/asdk_app_6a19d5012d308191a00a48780f7dcdcc) - Generative AI media creation. *Use case: Generate images or media using Fal's AI models.*
 - [Hot100.ai](https://chatgpt.com/apps/hot100-ai) - Weekly AI project chart. *Use case: Tracking trending AI projects ranked by community signals.*
 - [Hugging Face](https://huggingface.co) - Inspect models, datasets, Spaces, and research. *Use case: Model exploration, running inference on hosted models, discovering pretrained models for ML workflows.*
+- [Humanizer PRO](https://texthumanizer.pro) - Rewrite AI-assisted drafts so they read more naturally. *Use case: Revising a ChatGPT draft in Everyday, Formal or SEO mode without leaving the chat.*
 - [Krikey AI Animation](https://krikey.ai) - Animate music videos. *Use case: Generating AI-animated characters and music videos from text or audio.*
 - [MangaBoom](https://chatgpt.com/apps/mangaboom) - Turn text and chat into comics. *Use case: Generating manga-style comic panels from a prompt or transcript.*
 - [Manus](https://manus.im) - Create slides, websites, video. *Use case: Multi-modal generation across slides, sites, and video from a single brief.*
